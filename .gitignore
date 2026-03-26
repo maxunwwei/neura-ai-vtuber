@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Database / memory
+*.db
+*.sqlite
+*.sqlite3
+memories/chroma.db/
+memories/chroma.sqlite3
+
+# Recordings / generated audio
+recordings/
+output/
+temp/
+tmp/
+
+# Voice reference files
+voices/
+
+# Model / cache
+models/
+cache/
+.checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.local
+secrets.json
+config.local.json
+
+vtubeStudio_token.txt
+vtube_debug_log.txt
+pytorch/
+
+voices/
+recordings/
+logs/
+memories/
+*.db
+*.sqlite
+*.sqlite3
+
+venv/
+.venv/
+__pycache__/
+*.pyc
